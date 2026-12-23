@@ -1,0 +1,1 @@
+import{R as e,j as o,a as r}from"./index-CWuHg4Nz.js";import{P as a}from"./PrivacyPolicyPage-Osxd-zWd.js";import"./file-text-D_Oj0SGz.js";import"./trash-2-CVd0fJDK.js";const t=document.getElementById("root");t&&e.createRoot(t).render(o.jsx(r.StrictMode,{children:o.jsx(a,{onBack:()=>{window.location.href="/"}})}));

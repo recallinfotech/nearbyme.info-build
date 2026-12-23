@@ -10,6 +10,23 @@
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
 
+  # Clean SEO URLs for separate dedicated pages
+  RewriteRule ^about/?$ about.html [L]
+  RewriteRule ^events/?$ events.html [L]
+  RewriteRule ^features/?$ features.html [L]
+  RewriteRule ^how-it-works/?$ how-it-works.html [L]
+  RewriteRule ^business/?$ business.html [L]
+  RewriteRule ^app/?$ app-preview.html [L]
+  RewriteRule ^app-preview/?$ app-preview.html [L]
+  RewriteRule ^download/?$ download.html [L]
+  RewriteRule ^contact/?$ contact.html [L]
+  RewriteRule ^events-guide/?$ events-guide.html [L]
+  RewriteRule ^add-events/?$ events-guide.html [L]
+  RewriteRule ^privacy/?$ privacy.html [L]
+  RewriteRule ^terms/?$ terms.html [L]
+  RewriteRule ^data-deletion/?$ user-deleted.html [L]
+  RewriteRule ^user-deleted/?$ user-deleted.html [L]
+
   # Route Event / Job / Rental / Item share URLs through share.php for dynamic Open Graph tags
   RewriteRule ^(?:event|events|e)/([0-9a-zA-Z_-]+)/?$ share.php?type=event&id=$1 [L,QSA]
 
@@ -20,6 +37,6 @@
   RewriteCond %{QUERY_STRING} (?:^|&)(?:event_id|e|business_id|provider_id|b)=[0-9a-zA-Z_-]+ [NC]
   RewriteRule ^$ share.php [L,QSA]
 
-  # Otherwise redirect all requests to index.html for SPA routing
+  # Otherwise redirect all requests to index.html for SPA fallback routing
   RewriteRule ^ index.html [L]
 </IfModule>

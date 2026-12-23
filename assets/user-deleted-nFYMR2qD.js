@@ -1,0 +1,1 @@
+import{R as e,j as t,a as r}from"./index-CWuHg4Nz.js";import{D as a}from"./DataDeletionPage-L5EqRUZd.js";import"./trash-2-CVd0fJDK.js";import"./triangle-alert-BuLQ4of7.js";const o=document.getElementById("root");o&&e.createRoot(o).render(t.jsx(r.StrictMode,{children:t.jsx(a,{onBack:()=>{window.location.href="/"}})}));

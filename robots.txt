@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /og-helper.php
+Disallow: /share.php
+Disallow: /og-image.php
+
+Sitemap: https://nearbyme.info/sitemap.xml
