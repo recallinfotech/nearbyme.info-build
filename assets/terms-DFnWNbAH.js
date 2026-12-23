@@ -1,0 +1,1 @@
+import{R as o,j as t,a as r}from"./index-D19oh5hi.js";import{T as m}from"./TermsPage-BcAnq5aS.js";import"./file-text-BVsJYCXO.js";import"./triangle-alert-BF8My7Pp.js";const e=document.getElementById("root");e&&o.createRoot(e).render(t.jsx(r.StrictMode,{children:t.jsx(m,{})}));

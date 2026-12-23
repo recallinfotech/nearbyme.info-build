@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "recall.nearbyme.app",
+      "sha256_cert_fingerprints": [
+        "8F:D4:C5:60:C4:E4:BC:E9:76:02:1C:CC:DA:FE:D9:57:65:97:C3:B1:65:94:3C:24:A8:34:48:30:61:B6:3D:DD"
+      ]
+    }
+  }
+]

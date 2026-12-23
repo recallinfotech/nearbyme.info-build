@@ -1,0 +1,25 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Clean JPEG Open Graph image URL (e.g. /og-image/event/60.jpg or /og-image/business/1.jpg)
+  RewriteRule ^og-image/(event|business)/([0-9a-zA-Z_-]+)\.(?:jpg|jpeg)$ og-image.php?type=$1&id=$2 [L,QSA]
+
+  # If the requested file or directory exists, serve it directly
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Route Event / Job / Rental / Item share URLs through share.php for dynamic Open Graph tags
+  RewriteRule ^(?:event|events|e)/([0-9a-zA-Z_-]+)/?$ share.php?type=event&id=$1 [L,QSA]
+
+  # Route Business / Provider share URLs through share.php for dynamic Open Graph tags
+  RewriteRule ^(?:business|provider|providers|b)/([0-9a-zA-Z_-]+)/?$ share.php?type=business&id=$1 [L,QSA]
+
+  # Route query-based share links (?event_id=60, ?provider_id=1, etc.) through share.php
+  RewriteCond %{QUERY_STRING} (?:^|&)(?:event_id|e|business_id|provider_id|b)=[0-9a-zA-Z_-]+ [NC]
+  RewriteRule ^$ share.php [L,QSA]
+
+  # Otherwise redirect all requests to index.html for SPA routing
+  RewriteRule ^ index.html [L]
+</IfModule>
